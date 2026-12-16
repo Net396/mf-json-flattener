@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/Net396/mf-json-flattener/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
 
 Entry for Fastest Nested JSON Flattener to Dotted CSV.
-main.mjs reads a JSON array of objects, flattens nested
+main.ts reads a JSON array of objects, flattens nested
 plain objects with dotted keys, keeps arrays as compact JSON
 strings, emits null and missing fields as empty strings,
 sorts all column names lexicographically for the header,

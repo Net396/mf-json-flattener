@@ -1,5 +1,6 @@
 // Fastest nested JSON flattener to dotted CSV (pure Node).
 // Revised after sample check: output matches expected CSV exactly.
+// Entrypoint is main.ts, run directly by Node 22 type stripping.
 // Reads a JSON array of objects from stdin or /input, flattens
 // nested plain objects with '.' keys, keeps arrays as compact
 // JSON strings, emits null/missing as empty, sorts columns
