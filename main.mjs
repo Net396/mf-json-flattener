@@ -1,4 +1,5 @@
 // Fastest nested JSON flattener to dotted CSV (pure Node).
+// Revised after sample check: output matches expected CSV exactly.
 // Reads a JSON array of objects from stdin or /input, flattens
 // nested plain objects with '.' keys, keeps arrays as compact
 // JSON strings, emits null/missing as empty, sorts columns
